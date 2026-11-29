@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-11-28T23:06:03Z",
-  "lastRun": "2026-11-28T23:06:03Z",
+  "asOf": "2026-11-29T04:30:15Z",
+  "lastRun": "2026-11-29T04:30:15Z",
   "status": "UPDATED",
   "bankRate": 4.0,
   "bankRateAsOf": "2026-11-26",
@@ -692,7 +692,7 @@
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "guidance": {
-    "asOf": "2026-11-28",
+    "asOf": "2026-11-29",
     "headline": "Inflation is expected to reach about 5% by mid-2027 We’ve raised Bank Rate to reduce how much rising energy costs affect other prices",
     "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
     "note": "Extracted from official BoE explanation; checked on retrieval date"
@@ -1621,7 +1621,7 @@
   },
   "errors": [],
   "listingsAsOf": "2026-11-27T17:51:31Z",
-  "lastAttempt": "2026-11-28T23:06:03Z",
+  "lastAttempt": "2026-11-29T04:30:15Z",
   "hpi": {
     "date": "2026-09",
     "averagePrice": 367920,
@@ -5143,17 +5143,17 @@
     }
   },
   "localSales": {
-    "asOf": "2026-11-28",
-    "periodEnd": "2026-06",
-    "previousPeriodEnd": "2025-06",
+    "asOf": "2026-11-29",
+    "periodEnd": "2026-07",
+    "previousPeriodEnd": "2025-07",
     "scope": "CM12 0 postcode sector",
     "typeDescription": "Detached and semi-detached completed sales",
-    "medianPrice": 500000,
-    "previousMedianPrice": 507500,
-    "annualChange": -1.478,
-    "count": 66,
-    "previousCount": 70,
-    "bandSales": 26,
+    "medianPrice": 525000,
+    "previousMedianPrice": 520000,
+    "annualChange": 0.962,
+    "count": 68,
+    "previousCount": 73,
+    "bandSales": 28,
     "priceBand": "£450,000–£600,000",
     "sourceUrl": "https://www.gov.uk/government/statistical-data-sets/price-paid-data-yearly-file",
     "note": "Price Paid Data has no bedroom count, floor area, station distance or end-terrace flag; not a listing search. Latest months excluded for registration lag.",
