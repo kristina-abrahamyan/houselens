@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-11-30T17:42:51Z",
-  "lastRun": "2026-11-30T17:42:51Z",
+  "asOf": "2026-12-01T08:03:34Z",
+  "lastRun": "2026-12-01T08:03:34Z",
   "status": "UPDATED",
   "bankRate": 4.0,
   "bankRateAsOf": "2026-11-27",
@@ -692,7 +692,7 @@
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "guidance": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "headline": "Inflation is expected to reach about 5% by mid-2027 We’ve raised Bank Rate to reduce how much rising energy costs affect other prices",
     "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
     "note": "Extracted from official BoE explanation; checked on retrieval date"
@@ -1621,7 +1621,7 @@
   },
   "errors": [],
   "listingsAsOf": "2026-11-27T17:51:31Z",
-  "lastAttempt": "2026-11-30T17:42:51Z",
+  "lastAttempt": "2026-12-01T08:03:34Z",
   "hpi": {
     "date": "2026-09",
     "averagePrice": 367920,
@@ -3897,6 +3897,13 @@
       ],
       "2026": [
         {
+          "id": "5F5A685F-7F84-6453-E063-4804A8C065F1",
+          "date": "2026-01-05",
+          "price": 830000,
+          "type": "D",
+          "sector": "CM12 9"
+        },
+        {
           "id": "49E87C31-D5B7-591C-E063-4704A8C00C31",
           "date": "2026-01-07",
           "price": 450000,
@@ -3915,6 +3922,13 @@
           "date": "2026-01-07",
           "price": 660000,
           "type": "D",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7BA1-6453-E063-4804A8C065F1",
+          "date": "2026-01-07",
+          "price": 375000,
+          "type": "T",
           "sector": "CM12 0"
         },
         {
@@ -3944,6 +3958,13 @@
           "price": 427500,
           "type": "T",
           "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-2D17-6453-E063-4804A8C065F1",
+          "date": "2026-01-09",
+          "price": 1250000,
+          "type": "D",
+          "sector": "CM12 9"
         },
         {
           "id": "49E87C31-DB74-591C-E063-4704A8C00C31",
@@ -4000,6 +4021,13 @@
           "price": 1200000,
           "type": "D",
           "sector": "CM12 9"
+        },
+        {
+          "id": "5F5A685F-803E-6453-E063-4804A8C065F1",
+          "date": "2026-01-28",
+          "price": 495000,
+          "type": "D",
+          "sector": "CM12 0"
         },
         {
           "id": "4C1B673F-16F4-D8EA-E063-4704A8C0BF7D",
@@ -4202,6 +4230,13 @@
           "date": "2026-02-27",
           "price": 485000,
           "type": "S",
+          "sector": "CM12 9"
+        },
+        {
+          "id": "5F5A685F-2D4E-6453-E063-4804A8C065F1",
+          "date": "2026-02-27",
+          "price": 537850,
+          "type": "D",
           "sector": "CM12 9"
         },
         {
@@ -4632,6 +4667,13 @@
           "sector": "CM12 0"
         },
         {
+          "id": "5F5A685F-7D23-6453-E063-4804A8C065F1",
+          "date": "2026-05-22",
+          "price": 380000,
+          "type": "T",
+          "sector": "CM12 0"
+        },
+        {
           "id": "559C5AD5-088A-AFE3-E063-4804A8C004A4",
           "date": "2026-05-28",
           "price": 1270000,
@@ -4644,6 +4686,13 @@
           "price": 330000,
           "type": "T",
           "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7C5B-6453-E063-4804A8C065F1",
+          "date": "2026-05-28",
+          "price": 1020000,
+          "type": "D",
+          "sector": "CM12 9"
         },
         {
           "id": "559C5AD5-0773-AFE3-E063-4804A8C004A4",
@@ -4660,11 +4709,39 @@
           "sector": "CM12 0"
         },
         {
+          "id": "5F5A685F-7A69-6453-E063-4804A8C065F1",
+          "date": "2026-06-01",
+          "price": 530000,
+          "type": "S",
+          "sector": "CM12 0"
+        },
+        {
           "id": "559C5AD5-0AB9-AFE3-E063-4804A8C004A4",
           "date": "2026-06-02",
           "price": 402000,
           "type": "T",
           "sector": "CM12 9"
+        },
+        {
+          "id": "5F5A685F-7D39-6453-E063-4804A8C065F1",
+          "date": "2026-06-02",
+          "price": 510000,
+          "type": "S",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-2B72-6453-E063-4804A8C065F1",
+          "date": "2026-06-05",
+          "price": 442500,
+          "type": "T",
+          "sector": "CM12 9"
+        },
+        {
+          "id": "5F5A685F-7D92-6453-E063-4804A8C065F1",
+          "date": "2026-06-05",
+          "price": 390000,
+          "type": "T",
+          "sector": "CM12 0"
         },
         {
           "id": "5834E4E8-B12C-29C7-E063-4804A8C015BC",
@@ -4684,6 +4761,13 @@
           "id": "5834E4E8-B08E-29C7-E063-4804A8C015BC",
           "date": "2026-06-12",
           "price": 675000,
+          "type": "D",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7A00-6453-E063-4804A8C065F1",
+          "date": "2026-06-15",
+          "price": 850000,
           "type": "D",
           "sector": "CM12 0"
         },
@@ -4898,6 +4982,13 @@
           "sector": "CM12 9"
         },
         {
+          "id": "5F5A685F-7A93-6453-E063-4804A8C065F1",
+          "date": "2026-07-27",
+          "price": 450000,
+          "type": "T",
+          "sector": "CM12 0"
+        },
+        {
           "id": "5A7B802C-9A3C-1886-E063-4704A8C021AE",
           "date": "2026-07-28",
           "price": 664000,
@@ -5052,10 +5143,24 @@
           "sector": "CM12 9"
         },
         {
+          "id": "5F5A685F-7D75-6453-E063-4804A8C065F1",
+          "date": "2026-08-25",
+          "price": 370000,
+          "type": "T",
+          "sector": "CM12 0"
+        },
+        {
           "id": "5CD70F5D-22B6-FB1F-E063-4704A8C08825",
           "date": "2026-08-27",
           "price": 1380000,
           "type": "D",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7B24-6453-E063-4804A8C065F1",
+          "date": "2026-08-27",
+          "price": 460000,
+          "type": "T",
           "sector": "CM12 0"
         },
         {
@@ -5094,6 +5199,13 @@
           "sector": "CM12 0"
         },
         {
+          "id": "5F5A685F-7B44-6453-E063-4804A8C065F1",
+          "date": "2026-09-08",
+          "price": 825000,
+          "type": "D",
+          "sector": "CM12 0"
+        },
+        {
           "id": "5CD70F5D-203C-FB1F-E063-4704A8C08825",
           "date": "2026-09-09",
           "price": 375000,
@@ -5108,10 +5220,24 @@
           "sector": "CM12 0"
         },
         {
+          "id": "5F5A685F-8075-6453-E063-4804A8C065F1",
+          "date": "2026-09-11",
+          "price": 543000,
+          "type": "S",
+          "sector": "CM12 0"
+        },
+        {
           "id": "5CD70F5D-1FE4-FB1F-E063-4704A8C08825",
           "date": "2026-09-17",
           "price": 293000,
           "type": "T",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7F71-6453-E063-4804A8C065F1",
+          "date": "2026-09-17",
+          "price": 600000,
+          "type": "S",
           "sector": "CM12 0"
         },
         {
@@ -5129,21 +5255,147 @@
           "sector": "CM12 0"
         },
         {
+          "id": "5F5A685F-7B3B-6453-E063-4804A8C065F1",
+          "date": "2026-09-18",
+          "price": 650000,
+          "type": "D",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7EF8-6453-E063-4804A8C065F1",
+          "date": "2026-09-18",
+          "price": 970000,
+          "type": "D",
+          "sector": "CM12 9"
+        },
+        {
+          "id": "5F5A685F-7F8E-6453-E063-4804A8C065F1",
+          "date": "2026-09-18",
+          "price": 410000,
+          "type": "S",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-80D6-6453-E063-4804A8C065F1",
+          "date": "2026-09-18",
+          "price": 988750,
+          "type": "D",
+          "sector": "CM12 9"
+        },
+        {
           "id": "5CD70F5D-1EF9-FB1F-E063-4704A8C08825",
           "date": "2026-09-22",
           "price": 675000,
           "type": "D",
           "sector": "CM12 9"
+        },
+        {
+          "id": "5F5A685F-7AAB-6453-E063-4804A8C065F1",
+          "date": "2026-09-23",
+          "price": 537000,
+          "type": "D",
+          "sector": "CM12 9"
+        },
+        {
+          "id": "5F5A685F-7C11-6453-E063-4804A8C065F1",
+          "date": "2026-09-25",
+          "price": 536000,
+          "type": "S",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7AB6-6453-E063-4804A8C065F1",
+          "date": "2026-10-02",
+          "price": 530000,
+          "type": "S",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7ACB-6453-E063-4804A8C065F1",
+          "date": "2026-10-02",
+          "price": 595000,
+          "type": "D",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7CB4-6453-E063-4804A8C065F1",
+          "date": "2026-10-02",
+          "price": 380000,
+          "type": "T",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7CBA-6453-E063-4804A8C065F1",
+          "date": "2026-10-02",
+          "price": 461000,
+          "type": "S",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7D6B-6453-E063-4804A8C065F1",
+          "date": "2026-10-05",
+          "price": 435000,
+          "type": "S",
+          "sector": "CM12 9"
+        },
+        {
+          "id": "5F5A685F-80BB-6453-E063-4804A8C065F1",
+          "date": "2026-10-06",
+          "price": 965000,
+          "type": "D",
+          "sector": "CM12 9"
+        },
+        {
+          "id": "5F5A685F-7B54-6453-E063-4804A8C065F1",
+          "date": "2026-10-07",
+          "price": 450000,
+          "type": "S",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7A8C-6453-E063-4804A8C065F1",
+          "date": "2026-10-09",
+          "price": 460000,
+          "type": "T",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7B0A-6453-E063-4804A8C065F1",
+          "date": "2026-10-14",
+          "price": 450000,
+          "type": "S",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7BD3-6453-E063-4804A8C065F1",
+          "date": "2026-10-14",
+          "price": 850000,
+          "type": "D",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7A9F-6453-E063-4804A8C065F1",
+          "date": "2026-10-16",
+          "price": 348000,
+          "type": "T",
+          "sector": "CM12 0"
+        },
+        {
+          "id": "5F5A685F-7B9E-6453-E063-4804A8C065F1",
+          "date": "2026-10-19",
+          "price": 715000,
+          "type": "D",
+          "sector": "CM12 0"
         }
       ]
     },
     "checkedMonths": {
       "2025": "2026-11",
-      "2026": "2026-11"
+      "2026": "2026-12"
     }
   },
   "localSales": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "periodEnd": "2026-07",
     "previousPeriodEnd": "2025-07",
     "scope": "CM12 0 postcode sector",
@@ -5151,9 +5403,9 @@
     "medianPrice": 525000,
     "previousMedianPrice": 520000,
     "annualChange": 0.962,
-    "count": 68,
+    "count": 71,
     "previousCount": 73,
-    "bandSales": 28,
+    "bandSales": 30,
     "priceBand": "£450,000–£600,000",
     "sourceUrl": "https://www.gov.uk/government/statistical-data-sets/price-paid-data-yearly-file",
     "note": "Price Paid Data has no bedroom count, floor area, station distance or end-terrace flag; not a listing search. Latest months excluded for registration lag.",
