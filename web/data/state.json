@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-01T08:03:34Z",
-  "lastRun": "2026-12-01T08:03:34Z",
+  "asOf": "2026-12-02T05:25:29Z",
+  "lastRun": "2026-12-02T05:25:29Z",
   "status": "UPDATED",
   "bankRate": 4.0,
-  "bankRateAsOf": "2026-11-27",
+  "bankRateAsOf": "2026-11-30",
   "history": [
     {
       "date": "1984-01-03",
@@ -595,886 +595,190 @@
     }
   ],
   "ois": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-30",
     "forecast": [
       {
         "months": 3,
-        "rate": 4.3817,
-        "oisForward": 4.3674
+        "rate": 4.3831,
+        "oisForward": 4.369
       },
       {
         "months": 6,
-        "rate": 4.6595,
-        "oisForward": 4.6452
+        "rate": 4.6615,
+        "oisForward": 4.6474
       },
       {
         "months": 12,
-        "rate": 4.87,
-        "oisForward": 4.8557
+        "rate": 4.8629,
+        "oisForward": 4.8488
       }
     ],
-    "soniaBasis": 0.0143,
+    "soniaBasis": 0.0141,
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "gilts": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-30",
     "rpiBreakeven": null,
     "inflationReference": {
       "months": 36,
-      "rate": 3.4054
+      "rate": 3.4446
     },
     "curve": [
       {
         "months": 30,
-        "rate": 3.4922
+        "rate": 3.5329
       },
       {
         "months": 36,
-        "rate": 3.4054
+        "rate": 3.4446
       },
       {
         "months": 42,
-        "rate": 3.3354
+        "rate": 3.3727
       },
       {
         "months": 48,
-        "rate": 3.2762
+        "rate": 3.3113
       },
       {
         "months": 54,
-        "rate": 3.2254
+        "rate": 3.2581
       },
       {
         "months": 60,
-        "rate": 3.182
+        "rate": 3.2122
       },
       {
         "months": 66,
-        "rate": 3.1454
+        "rate": 3.1732
       },
       {
         "months": 72,
-        "rate": 3.115
+        "rate": 3.1404
       },
       {
         "months": 78,
-        "rate": 3.0902
+        "rate": 3.1134
       },
       {
         "months": 84,
-        "rate": 3.0706
+        "rate": 3.0917
       },
       {
         "months": 90,
-        "rate": 3.0556
+        "rate": 3.0746
       },
       {
         "months": 96,
-        "rate": 3.0445
+        "rate": 3.0617
       },
       {
         "months": 102,
-        "rate": 3.037
+        "rate": 3.0525
       },
       {
         "months": 108,
-        "rate": 3.0325
+        "rate": 3.0464
       },
       {
         "months": 114,
-        "rate": 3.0305
+        "rate": 3.0431
       },
       {
         "months": 120,
-        "rate": 3.0307
+        "rate": 3.0419
       }
     ],
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "guidance": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "headline": "Inflation is expected to reach about 5% by mid-2027 We’ve raised Bank Rate to reduce how much rising energy costs affect other prices",
     "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
     "note": "Extracted from official BoE explanation; checked on retrieval date"
   },
   "listings": [
     {
-      "id": "rightmove:167897267",
-      "price": 1000000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Central Avenue, Billericay, CM12",
-      "distanceMiles": 1.006,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/167897267",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:95489715",
-      "price": 475000,
+      "id": "rightmove:91621905",
+      "price": 550000,
       "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "Dukes Farm Close, Billericay, CM12",
-      "distanceMiles": 0.727,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/95489715",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93268890",
-      "price": 800000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Mountnessing Road, Billericay",
-      "distanceMiles": 0.496,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93268890",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:95282679",
-      "price": 790000,
-      "bedrooms": 4,
       "type": "Type unverified",
-      "address": "The White House, 59 High Street, Stock, Ingatestone, Essex, CM4 9BN",
-      "distanceMiles": 2.531,
+      "address": "L C Strong Ltd, Chapel Street, Billericay, Essex, CM12 9LT",
+      "distanceMiles": 0.203,
       "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/95282679",
+      "url": "https://www.rightmove.co.uk/properties/91621905",
       "portal": "Rightmove via RealtyAPI",
       "sourceProvider": "RealtyAPI"
     },
     {
-      "id": "rightmove:92118774",
+      "id": "rightmove:87541605",
+      "price": 465000,
+      "bedrooms": 3,
+      "type": "Detached",
+      "address": "Fore Street, Noak Bridge, SS15",
+      "distanceMiles": 2.961,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/87541605",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:94722177",
+      "price": 399950,
+      "bedrooms": 2,
+      "type": "Type unverified",
+      "address": "Coxbridge Court, Billericay, CM12",
+      "distanceMiles": 0.174,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/94722177",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:95097306",
+      "price": 399950,
+      "bedrooms": 2,
+      "type": "Semi-detached",
+      "address": "Portman Drive, Billericay, CM12",
+      "distanceMiles": 0.805,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/95097306",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:96020355",
+      "price": 350000,
+      "bedrooms": 3,
+      "type": "Type unverified",
+      "address": "Carpenter Path, Hutton, Brentwood",
+      "distanceMiles": 3.005,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/96020355",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:94977711",
       "price": 700000,
       "bedrooms": 4,
       "type": "Detached",
-      "address": "Reeds Close, Basildon, SS15",
+      "address": "Reeds Close, 'The Dunton Fields Estate', Laindon, SS15",
       "distanceMiles": 3.043,
       "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/92118774",
+      "url": "https://www.rightmove.co.uk/properties/94977711",
       "portal": "Rightmove via RealtyAPI",
       "sourceProvider": "RealtyAPI"
     },
     {
-      "id": "rightmove:92788068",
-      "price": 625000,
-      "bedrooms": 4,
-      "type": "Semi-detached",
-      "address": "Perry Street, Billericay, Essex",
-      "distanceMiles": 1.001,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/92788068",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:90255033",
-      "price": 700000,
+      "id": "rightmove:171809804",
+      "price": 950000,
       "bedrooms": 4,
       "type": "Detached",
-      "address": "Mons Avenue, Billericay, CM11",
-      "distanceMiles": 0.756,
+      "address": "Thynne Road, Billericay, CM11",
+      "distanceMiles": 0.671,
       "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/90255033",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93341511",
-      "price": 650000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Bell Hill Close, Great Burstead, Billericay, Essex",
-      "distanceMiles": 0.849,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93341511",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:95242224",
-      "price": 525000,
-      "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "Eastfield Road, Noak Bridge, SS15",
-      "distanceMiles": 2.962,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/95242224",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93867741",
-      "price": 485000,
-      "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "Dunton Road,\r\nBasildon,\r\nEssex,\r\nSS15 4DB",
-      "distanceMiles": 2.814,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93867741",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:91026990",
-      "price": 375000,
-      "bedrooms": 3,
-      "type": "Type unverified",
-      "address": "Chapel Court, Billericay",
-      "distanceMiles": 0.294,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/91026990",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:92650410",
-      "price": 750000,
-      "bedrooms": 3,
-      "type": "Detached",
-      "address": "Cherry Trees, London Road, Crays Hill, Billericay, Essex",
-      "distanceMiles": 3.046,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/92650410",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:170163887",
-      "price": 595000,
-      "bedrooms": 3,
-      "type": "Type unverified",
-      "address": "Dakyn Drive, Stock, CM4",
-      "distanceMiles": 2.543,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/170163887",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:92847738",
-      "price": 675000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Dunton Road,\r\nBasildon,\r\nEssex,\r\nSS15 4DB",
-      "distanceMiles": 2.814,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/92847738",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:94453728",
-      "price": 650000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Bell Hill Close, Billericay, CM12",
-      "distanceMiles": 0.842,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/94453728",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:90489627",
-      "price": 650000,
-      "bedrooms": 3,
-      "type": "Detached",
-      "address": "Southend road\r\nBillericay\r\nEssex\r\nCM11 2PT",
-      "distanceMiles": 1.698,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/90489627",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:91793835",
-      "price": 725000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Wick Glen, Billericay",
-      "distanceMiles": 0.54,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/91793835",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93968208",
-      "price": 739000,
-      "bedrooms": 4,
-      "type": "Type unverified",
-      "address": "Walsingham Way, Billericay, Essex",
-      "distanceMiles": 1.014,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93968208",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:92435346",
-      "price": 985000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Southend Road,\r\nBillericay,\r\nEssex\r\nCM11",
-      "distanceMiles": 1.295,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/92435346",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93964512",
-      "price": 475000,
-      "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "Gordon Close, Billericay, Essex",
-      "distanceMiles": 0.539,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93964512",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:94310757",
-      "price": 1000000,
-      "bedrooms": 5,
-      "type": "Type unverified",
-      "address": "Billericay",
-      "distanceMiles": 1.325,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/94310757",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:92202693",
-      "price": 450000,
-      "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "Rosebay Avenue, Billericay",
-      "distanceMiles": 0.904,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/92202693",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:92591955",
-      "price": 800000,
-      "bedrooms": 5,
-      "type": "Semi-detached",
-      "address": "Grove Road, Billericay",
-      "distanceMiles": 0.389,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/92591955",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:94155198",
-      "price": 830000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Southend Road,\r\nBillericay,\r\nEssex\r\nCM11",
-      "distanceMiles": 1.295,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/94155198",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:170343233",
-      "price": 749950,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Kennel Lane,\r\nBillericay,\r\nEssex,\r\nCM129RR",
-      "distanceMiles": 1.079,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/170343233",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:92200128",
-      "price": 400000,
-      "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "Celandine Close, Billericay",
-      "distanceMiles": 0.659,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/92200128",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:174829568",
-      "price": 595000,
-      "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "Short Lane, Ramsden Heath, Billericay",
-      "distanceMiles": 2.374,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/174829568",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:95931279",
-      "price": 575000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Stonechat Road, Billericay, Essex, CM11 2NZ",
-      "distanceMiles": 0.956,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/95931279",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:90958887",
-      "price": 675000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Devereux Way, Billericay, CM12",
-      "distanceMiles": 0.868,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/90958887",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:95157231",
-      "price": 400000,
-      "bedrooms": 3,
-      "type": "Type unverified",
-      "address": "Tyrrells Road, Billericay, Essex, CM11",
-      "distanceMiles": 1.571,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/95157231",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:90787722",
-      "price": 625000,
-      "bedrooms": 3,
-      "type": "Type unverified",
-      "address": "Church Road, Ramsden Heath, Billericay",
-      "distanceMiles": 2.703,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/90787722",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93427662",
-      "price": 595000,
-      "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "Southend Road,\r\nBillericay,\r\nEssex\r\nCM11",
-      "distanceMiles": 1.295,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93427662",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:94622790",
-      "price": 525000,
-      "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "St. Peters Walk, Billericay",
-      "distanceMiles": 0.691,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/94622790",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93427653",
-      "price": 610000,
-      "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "Southend Road,\r\nBillericay,\r\nEssex\r\nCM11",
-      "distanceMiles": 1.295,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93427653",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:95355417",
-      "price": 620000,
-      "bedrooms": 3,
-      "type": "Detached",
-      "address": "Southend Road, Billericay",
-      "distanceMiles": 1.33,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/95355417",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:90282501",
-      "price": 795000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Southend Road,\r\nBillericay,\r\nEssex\r\nCM11",
-      "distanceMiles": 1.295,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/90282501",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:95754951",
-      "price": 575000,
-      "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "Quilters Drive, Billericay",
-      "distanceMiles": 0.704,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/95754951",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93471165",
-      "price": 365000,
-      "bedrooms": 2,
-      "type": "Type unverified",
-      "address": "Arundel Close, Billericay, CM12",
-      "distanceMiles": 1.252,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93471165",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:95021367",
-      "price": 830000,
-      "bedrooms": 4,
-      "type": "Type unverified",
-      "address": "Southend Road, Billericay",
-      "distanceMiles": 1.342,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/95021367",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:90527091",
-      "price": 450000,
-      "bedrooms": 2,
-      "type": "End of terrace",
-      "address": "Laindon Common Road, Little Burstead, Billericay, Essex, CM12",
-      "distanceMiles": 1.648,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/90527091",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93088989",
-      "price": 325000,
-      "bedrooms": 3,
-      "type": "End of terrace",
-      "address": "Ganels Close, Billericay, Essex, CM11",
-      "distanceMiles": 1.21,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93088989",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93704727",
-      "price": 425000,
-      "bedrooms": 3,
-      "type": "End of terrace",
-      "address": "Wainwright Avenue, Hutton, CM13",
-      "distanceMiles": 2.893,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93704727",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93636639",
-      "price": 700000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Greens Farm Lane, Billericay, CM11",
-      "distanceMiles": 0.616,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93636639",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:94506555",
-      "price": 525000,
-      "bedrooms": 4,
-      "type": "Semi-detached",
-      "address": "Burstead Drive, Billericay, CM11",
-      "distanceMiles": 1.347,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/94506555",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93281508",
-      "price": 1000000,
-      "bedrooms": 5,
-      "type": "Detached",
-      "address": "Clifton Way, Hutton, CM13",
-      "distanceMiles": 2.928,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93281508",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93520740",
-      "price": 425000,
-      "bedrooms": 3,
-      "type": "Detached",
-      "address": "Wash Road, Basildon, Essex, SS15",
-      "distanceMiles": 2.921,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93520740",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:94154547",
-      "price": 575000,
-      "bedrooms": 4,
-      "type": "Semi-detached",
-      "address": "Edwards Way, Hutton, CM13",
-      "distanceMiles": 2.747,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/94154547",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:90812730",
-      "price": 825000,
-      "bedrooms": 3,
-      "type": "Detached",
-      "address": "London Road, Billericay, CM12",
-      "distanceMiles": 1.201,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/90812730",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:91606881",
-      "price": 850000,
-      "bedrooms": 4,
-      "type": "Semi-detached",
-      "address": "Goodwood Avenue, Hutton, CM13",
-      "distanceMiles": 2.464,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/91606881",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:91847208",
-      "price": 600000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Cedar Road, Hutton, Brentwood",
-      "distanceMiles": 2.876,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/91847208",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93008103",
-      "price": 800000,
-      "bedrooms": 5,
-      "type": "Detached",
-      "address": "Noak Hill Road, Basildon, SS15",
-      "distanceMiles": 2.622,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93008103",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:171367346",
-      "price": 920000,
-      "bedrooms": 5,
-      "type": "Detached",
-      "address": "Cedar Road, Hutton, CM13",
-      "distanceMiles": 2.853,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/171367346",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:95854845",
-      "price": 900000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Manor Close, Ramsden Heath, Billericay, Essex",
-      "distanceMiles": 2.427,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/95854845",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:91826694",
-      "price": 450000,
-      "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "Frithwood Lane, Billericay, CM12",
-      "distanceMiles": 1.173,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/91826694",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:92603793",
-      "price": 380000,
-      "bedrooms": 3,
-      "type": "Type unverified",
-      "address": "Coram Green, Hutton, CM13",
-      "distanceMiles": 2.926,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/92603793",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:94846215",
-      "price": 600000,
-      "bedrooms": 4,
-      "type": "Semi-detached",
-      "address": "Abbots Ride, Billericay, CM11",
-      "distanceMiles": 0.461,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/94846215",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:166914059",
-      "price": 475000,
-      "bedrooms": 3,
-      "type": "Semi-detached",
-      "address": "Copperfield, Billericay",
-      "distanceMiles": 1.548,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/166914059",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:95299164",
-      "price": 475000,
-      "bedrooms": 4,
-      "type": "Semi-detached",
-      "address": "Portman Drive, Billericay",
-      "distanceMiles": 0.811,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/95299164",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93013185",
-      "price": 850000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Collins Way, Hutton",
-      "distanceMiles": 2.485,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93013185",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:91771713",
-      "price": 325000,
-      "bedrooms": 3,
-      "type": "Type unverified",
-      "address": "Latimer Drive, Basildon, SS15",
-      "distanceMiles": 2.851,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/91771713",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:174747071",
-      "price": 325000,
-      "bedrooms": 2,
-      "type": "Type unverified",
-      "address": "Lime Place, Steeple View, SS15",
-      "distanceMiles": 3.02,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/174747071",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93051927",
-      "price": 595000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Dunton Road,\r\nBasildon,\r\nEssex,\r\nSS15 4DB",
-      "distanceMiles": 2.814,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93051927",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93147867",
-      "price": 535000,
-      "bedrooms": 4,
-      "type": "Semi-detached",
-      "address": "Tyrone Close, Billericay, Essex",
-      "distanceMiles": 1.47,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93147867",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:92393232",
-      "price": 450000,
-      "bedrooms": 2,
-      "type": "Semi-detached",
-      "address": "Southend road\r\nBillericay\r\nEssex\r\nCM11 2PT",
-      "distanceMiles": 1.698,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/92393232",
-      "portal": "Rightmove via RealtyAPI",
-      "sourceProvider": "RealtyAPI"
-    },
-    {
-      "id": "rightmove:93925737",
-      "price": 750000,
-      "bedrooms": 4,
-      "type": "Detached",
-      "address": "Tomlyns Close, Hutton, Brentwood",
-      "distanceMiles": 2.564,
-      "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/93925737",
+      "url": "https://www.rightmove.co.uk/properties/171809804",
       "portal": "Rightmove via RealtyAPI",
       "sourceProvider": "RealtyAPI"
     },
@@ -1491,26 +795,722 @@
       "sourceProvider": "RealtyAPI"
     },
     {
-      "id": "rightmove:95644305",
+      "id": "rightmove:93908028",
+      "price": 525000,
+      "bedrooms": 3,
+      "type": "Detached",
+      "address": "Sussex Way, Billericay",
+      "distanceMiles": 1.042,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93908028",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:95355417",
+      "price": 620000,
+      "bedrooms": 3,
+      "type": "Detached",
+      "address": "Southend Road, Billericay",
+      "distanceMiles": 1.33,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/95355417",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:91428804",
+      "price": 565000,
+      "bedrooms": 3,
+      "type": "Semi-detached",
+      "address": "Southend Road,\r\nBillericay,\r\nEssex\r\nCM11",
+      "distanceMiles": 1.295,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/91428804",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:95724912",
+      "price": 795000,
+      "bedrooms": 4,
+      "type": "Semi-detached",
+      "address": "Perry Street, Billericay",
+      "distanceMiles": 0.824,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/95724912",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:92914299",
+      "price": 425000,
+      "bedrooms": 3,
+      "type": "Semi-detached",
+      "address": "Recreation Walk, Ramsden Heath, CM11",
+      "distanceMiles": 2.354,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/92914299",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93715209",
+      "price": 300000,
+      "bedrooms": 3,
+      "type": "Type unverified",
+      "address": "Ash Green, Billericay, Essex",
+      "distanceMiles": 0.976,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93715209",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:91913859",
+      "price": 800000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Robert Close, Billericay",
+      "distanceMiles": 0.462,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/91913859",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:94258536",
+      "price": 485000,
+      "bedrooms": 3,
+      "type": "Semi-detached",
+      "address": "Perry Street, Billericay, CM12",
+      "distanceMiles": 0.78,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/94258536",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93288987",
+      "price": 500000,
+      "bedrooms": 3,
+      "type": "Semi-detached",
+      "address": "Dhami Close, Billericay, Essex, CM11",
+      "distanceMiles": 0.873,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93288987",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:89439606",
+      "price": 575000,
+      "bedrooms": 3,
+      "type": "Detached",
+      "address": "Oakwood Avenue, Hutton, Brentwood",
+      "distanceMiles": 2.57,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/89439606",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:90251562",
+      "price": 440000,
+      "bedrooms": 3,
+      "type": "Type unverified",
+      "address": "Whitesmith Drive, Billericay, Essex, CM12 0FP",
+      "distanceMiles": 0.648,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/90251562",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93088989",
+      "price": 325000,
+      "bedrooms": 3,
+      "type": "End of terrace",
+      "address": "Ganels Close, Billericay, Essex, CM11",
+      "distanceMiles": 1.21,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93088989",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:90782685",
+      "price": 800000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Mountnessing Road, Billericay",
+      "distanceMiles": 0.848,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/90782685",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:90754155",
+      "price": 350000,
+      "bedrooms": 2,
+      "type": "End of terrace",
+      "address": "Wellington Mews, Billericay, Essex",
+      "distanceMiles": 0.656,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/90754155",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:174562259",
+      "price": 700000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "The Rising, Billericay",
+      "distanceMiles": 0.72,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/174562259",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:94730277",
+      "price": 450000,
+      "bedrooms": 3,
+      "type": "Semi-detached",
+      "address": "The Oaks ,Billericay, CM11 2RP",
+      "distanceMiles": 1.445,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/94730277",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:153956303",
+      "price": 500000,
+      "bedrooms": 3,
+      "type": "Type unverified",
+      "address": "Norsey Road, Billericay",
+      "distanceMiles": 0.092,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/153956303",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:90523515",
+      "price": 700000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Brightside, Billericay, Essex, CM12 0LP",
+      "distanceMiles": 0.774,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/90523515",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93925737",
+      "price": 750000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Tomlyns Close, Hutton, Brentwood",
+      "distanceMiles": 2.564,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93925737",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:90270429",
+      "price": 650000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Paget Drive, Billericay, CM12",
+      "distanceMiles": 0.868,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/90270429",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:95384967",
+      "price": 500000,
+      "bedrooms": 3,
+      "type": "Semi-detached",
+      "address": "South Ridge, Billericay, CM11",
+      "distanceMiles": 0.483,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/95384967",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:95384964",
       "price": 600000,
+      "bedrooms": 3,
+      "type": "Detached",
+      "address": "Oak Road, Downham, CM11",
+      "distanceMiles": 2.82,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/95384964",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:91026990",
+      "price": 375000,
+      "bedrooms": 3,
+      "type": "Type unverified",
+      "address": "Chapel Court, Billericay",
+      "distanceMiles": 0.294,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/91026990",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:92788068",
+      "price": 625000,
+      "bedrooms": 4,
+      "type": "Semi-detached",
+      "address": "Perry Street, Billericay, Essex",
+      "distanceMiles": 1.001,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/92788068",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:95405958",
+      "price": 425000,
+      "bedrooms": 3,
+      "type": "Semi-detached",
+      "address": "Hickstars Lane, Billericay, CM12",
+      "distanceMiles": 1.096,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/95405958",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:95662548",
+      "price": 550000,
+      "bedrooms": 3,
+      "type": "Type unverified",
+      "address": "Scrub Rise, Billericay",
+      "distanceMiles": 0.874,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/95662548",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:173729696",
+      "price": 700000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Frithwood Close, Billericay",
+      "distanceMiles": 1.156,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/173729696",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:92240838",
+      "price": 365000,
+      "bedrooms": 3,
+      "type": "Semi-detached",
+      "address": "Gascoigne Way, Billericay",
+      "distanceMiles": 0.815,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/92240838",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:170343233",
+      "price": 749950,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Kennel Lane,\r\nBillericay,\r\nEssex,\r\nCM129RR",
+      "distanceMiles": 1.079,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/170343233",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:163834025",
+      "price": 550000,
+      "bedrooms": 4,
+      "type": "Semi-detached",
+      "address": "Greens Farm Lane, Billericay",
+      "distanceMiles": 0.617,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/163834025",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:92847738",
+      "price": 650000,
       "bedrooms": 4,
       "type": "Detached",
       "address": "Dunton Road,\r\nBasildon,\r\nEssex,\r\nSS15 4DB",
       "distanceMiles": 2.814,
       "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/95644305",
+      "url": "https://www.rightmove.co.uk/properties/92847738",
       "portal": "Rightmove via RealtyAPI",
       "sourceProvider": "RealtyAPI"
     },
     {
-      "id": "rightmove:95644302",
-      "price": 515000,
+      "id": "rightmove:92898528",
+      "price": 575000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Mill Road, Billericay, Essex",
+      "distanceMiles": 1.615,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/92898528",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:94781307",
+      "price": 450000,
+      "bedrooms": 3,
+      "type": "Semi-detached",
+      "address": "The Oaks, Billericay, Essex",
+      "distanceMiles": 1.446,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/94781307",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93096162",
+      "price": 700000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Hillhouse Close, Billericay",
+      "distanceMiles": 0.562,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93096162",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93785652",
+      "price": 400000,
+      "bedrooms": 4,
+      "type": "Semi-detached",
+      "address": "Hollyford, Billericay, Essex, CM11",
+      "distanceMiles": 1.134,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93785652",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:95038068",
+      "price": 300000,
+      "bedrooms": 2,
+      "type": "End of terrace",
+      "address": "Chapel Street, Billericay, CM12",
+      "distanceMiles": 0.21,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/95038068",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:165097946",
+      "price": 410000,
+      "bedrooms": 3,
+      "type": "End of terrace",
+      "address": "Norton Place, Ramsden Heath, CM11",
+      "distanceMiles": 2.333,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/165097946",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:89881185",
+      "price": 900000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Crown Road, Billericay, CM11",
+      "distanceMiles": 0.261,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/89881185",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93399774",
+      "price": 950000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Church Lane, Crays Hill, CM11",
+      "distanceMiles": 2.317,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93399774",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:94027434",
+      "price": 445000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Church Road, Noak Bridge, SS15",
+      "distanceMiles": 2.971,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/94027434",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:89065374",
+      "price": 550000,
+      "bedrooms": 4,
+      "type": "Semi-detached",
+      "address": "Ganels Mews, Ganels Road, Billericay, Essex, CM11",
+      "distanceMiles": 1.186,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/89065374",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:95891976",
+      "price": 595000,
+      "bedrooms": 4,
+      "type": "Semi-detached",
+      "address": "Goodwood Avenue, Hutton, CM13",
+      "distanceMiles": 2.475,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/95891976",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:92115252",
+      "price": 875000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Ruskin Dene, Billericay, CM12",
+      "distanceMiles": 0.262,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/92115252",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:92052750",
+      "price": 485000,
+      "bedrooms": 3,
+      "type": "Semi-detached",
+      "address": "Recreation Walk, Ramsden Heath, Billericay, CM11",
+      "distanceMiles": 2.33,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/92052750",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:96030009",
+      "price": 350000,
+      "bedrooms": 3,
+      "type": "Type unverified",
+      "address": "Courage Walk, Hutton, CM13",
+      "distanceMiles": 2.942,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/96030009",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:92451021",
+      "price": 700000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Oakwood Avenue, Hutton, Brentwood",
+      "distanceMiles": 2.528,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/92451021",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93031152",
+      "price": 525000,
       "bedrooms": 3,
       "type": "Detached",
       "address": "Dunton Road,\r\nBasildon,\r\nEssex,\r\nSS15 4DB",
       "distanceMiles": 2.814,
       "distanceVerified": true,
-      "url": "https://www.rightmove.co.uk/properties/95644302",
+      "url": "https://www.rightmove.co.uk/properties/93031152",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93711912",
+      "price": 350000,
+      "bedrooms": 2,
+      "type": "Type unverified",
+      "address": "Coram Green, Hutton, Brentwood",
+      "distanceMiles": 2.976,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93711912",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93268890",
+      "price": 800000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Mountnessing Road, Billericay",
+      "distanceMiles": 0.496,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93268890",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93968208",
+      "price": 739000,
+      "bedrooms": 4,
+      "type": "Type unverified",
+      "address": "Walsingham Way, Billericay, Essex",
+      "distanceMiles": 1.014,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93968208",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:94444002",
+      "price": 600000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Wash Road, Noak Bridge, SS15",
+      "distanceMiles": 2.956,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/94444002",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93520740",
+      "price": 425000,
+      "bedrooms": 3,
+      "type": "Detached",
+      "address": "Wash Road, Basildon, Essex, SS15",
+      "distanceMiles": 2.921,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93520740",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:88011768",
+      "price": 525000,
+      "bedrooms": 2,
+      "type": "Semi-detached",
+      "address": "High Street, Stock, Ingatestone",
+      "distanceMiles": 2.709,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/88011768",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:167764193",
+      "price": 775000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Cambridge Close, Ingatestone, CM4",
+      "distanceMiles": 2.582,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/167764193",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:89877162",
+      "price": 525000,
+      "bedrooms": 4,
+      "type": "Semi-detached",
+      "address": "Brabner Gardens, Ramsden Heath, Billericay",
+      "distanceMiles": 2.315,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/89877162",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93964512",
+      "price": 475000,
+      "bedrooms": 3,
+      "type": "Semi-detached",
+      "address": "Gordon Close, Billericay, Essex",
+      "distanceMiles": 0.539,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93964512",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:93948711",
+      "price": 800000,
+      "bedrooms": 5,
+      "type": "Detached",
+      "address": "High View Rise, Crays Hill, CM11",
+      "distanceMiles": 3.043,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/93948711",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:95116365",
+      "price": 635000,
+      "bedrooms": 5,
+      "type": "Detached",
+      "address": "Redwood Drive, Laindon, Basildon",
+      "distanceMiles": 3.021,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/95116365",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:172922411",
+      "price": 425000,
+      "bedrooms": 2,
+      "type": "Type unverified",
+      "address": "High Street, Stock",
+      "distanceMiles": 2.679,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/172922411",
+      "portal": "Rightmove via RealtyAPI",
+      "sourceProvider": "RealtyAPI"
+    },
+    {
+      "id": "rightmove:173093117",
+      "price": 795000,
+      "bedrooms": 4,
+      "type": "Detached",
+      "address": "Highland Grove, Billericay",
+      "distanceMiles": 0.178,
+      "distanceVerified": true,
+      "url": "https://www.rightmove.co.uk/properties/173093117",
       "portal": "Rightmove via RealtyAPI",
       "sourceProvider": "RealtyAPI"
     }
@@ -1607,6 +1607,27 @@
           "price": 600000
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "observedAt": "2026-12-02T05:25:29Z",
+      "count": 3,
+      "medianPrice": 500000,
+      "scope": "confirmed station-radius matches from RealtyAPI; 0.75mi / 3 beds / £450k–£600k",
+      "properties": [
+        {
+          "id": "rightmove:95384967",
+          "price": 500000
+        },
+        {
+          "id": "rightmove:163834025",
+          "price": 550000
+        },
+        {
+          "id": "rightmove:93964512",
+          "price": 475000
+        }
+      ]
     }
   ],
   "sources": {
@@ -1620,8 +1641,8 @@
     "observedCpi": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23"
   },
   "errors": [],
-  "listingsAsOf": "2026-11-27T17:51:31Z",
-  "lastAttempt": "2026-12-01T08:03:34Z",
+  "listingsAsOf": "2026-12-02T05:25:29Z",
+  "lastAttempt": "2026-12-02T05:25:29Z",
   "hpi": {
     "date": "2026-09",
     "averagePrice": 367920,
@@ -1648,8 +1669,8 @@
     "diagnostics": {
       "rawResults": 160,
       "reasons": {
-        "outside": 92,
-        "unconfirmedType": 12
+        "unconfirmedType": 12,
+        "outside": 92
       }
     }
   },
@@ -1661,10 +1682,11 @@
     "ONS observed CPI",
     "BoE guidance",
     "Basildon HPI",
-    "CM12 completed sales"
+    "CM12 completed sales",
+    "RealtyAPI listings"
   ],
-  "soniaRate": 3.9857,
-  "soniaAsOf": "2026-11-26",
+  "soniaRate": 3.9859,
+  "soniaAsOf": "2026-11-27",
   "localSalesDataset": {
     "byYear": {
       "2025": [
@@ -5395,7 +5417,7 @@
     }
   },
   "localSales": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "periodEnd": "2026-07",
     "previousPeriodEnd": "2025-07",
     "scope": "CM12 0 postcode sector",
@@ -5419,7 +5441,7 @@
       "description": "around 5% mid-2027",
       "basis": "BoE published narrative, approximate, not a quarterly data point"
     },
-    "asOf": "2026-11-27",
+    "asOf": "2026-12-01",
     "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
     "series": [
       {
@@ -5444,7 +5466,7 @@
   },
   "listingRefresh": {
     "status": "ok",
-    "attemptedAt": "2026-11-27T17:51:31Z",
+    "attemptedAt": "2026-12-02T05:25:29Z",
     "message": "RealtyAPI search completed.",
     "rawRecords": 160,
     "retainedRecords": 68
