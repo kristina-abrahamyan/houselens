@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-02T09:43:43Z",
-  "lastRun": "2026-12-02T09:43:43Z",
+  "asOf": "2026-12-03T14:06:04Z",
+  "lastRun": "2026-12-03T14:06:04Z",
   "status": "UPDATED",
   "bankRate": 4.0,
-  "bankRateAsOf": "2026-12-01",
+  "bankRateAsOf": "2026-12-02",
   "history": [
     {
       "date": "1984-01-03",
@@ -595,104 +595,104 @@
     }
   ],
   "ois": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-02",
     "forecast": [
       {
         "months": 3,
-        "rate": 4.3835,
-        "oisForward": 4.369
+        "rate": 4.3919,
+        "oisForward": 4.3773
       },
       {
         "months": 6,
-        "rate": 4.6619,
-        "oisForward": 4.6474
+        "rate": 4.676,
+        "oisForward": 4.6614
       },
       {
         "months": 12,
-        "rate": 4.8633,
-        "oisForward": 4.8488
+        "rate": 4.9316,
+        "oisForward": 4.917
       }
     ],
-    "soniaBasis": 0.0145,
+    "soniaBasis": 0.0146,
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "gilts": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-02",
     "rpiBreakeven": null,
     "inflationReference": {
       "months": 36,
-      "rate": 3.4446
+      "rate": 3.6049
     },
     "curve": [
       {
         "months": 30,
-        "rate": 3.5329
+        "rate": 3.6973
       },
       {
         "months": 36,
-        "rate": 3.4446
+        "rate": 3.6049
       },
       {
         "months": 42,
-        "rate": 3.3727
+        "rate": 3.5267
       },
       {
         "months": 48,
-        "rate": 3.3113
+        "rate": 3.4582
       },
       {
         "months": 54,
-        "rate": 3.2581
+        "rate": 3.3978
       },
       {
         "months": 60,
-        "rate": 3.2122
+        "rate": 3.345
       },
       {
         "months": 66,
-        "rate": 3.1732
+        "rate": 3.2994
       },
       {
         "months": 72,
-        "rate": 3.1404
+        "rate": 3.2606
       },
       {
         "months": 78,
-        "rate": 3.1134
+        "rate": 3.2279
       },
       {
         "months": 84,
-        "rate": 3.0917
+        "rate": 3.2009
       },
       {
         "months": 90,
-        "rate": 3.0746
+        "rate": 3.179
       },
       {
         "months": 96,
-        "rate": 3.0617
+        "rate": 3.1617
       },
       {
         "months": 102,
-        "rate": 3.0525
+        "rate": 3.1483
       },
       {
         "months": 108,
-        "rate": 3.0464
+        "rate": 3.1384
       },
       {
         "months": 114,
-        "rate": 3.0431
+        "rate": 3.1314
       },
       {
         "months": 120,
-        "rate": 3.0419
+        "rate": 3.127
       }
     ],
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "guidance": {
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-03",
     "headline": "Inflation is expected to reach about 5% by mid-2027 We’ve raised Bank Rate to reduce how much rising energy costs affect other prices",
     "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
     "note": "Extracted from official BoE explanation; checked on retrieval date"
@@ -1642,7 +1642,7 @@
   },
   "errors": [],
   "listingsAsOf": "2026-12-02T05:25:29Z",
-  "lastAttempt": "2026-12-02T09:43:43Z",
+  "lastAttempt": "2026-12-03T14:06:04Z",
   "hpi": {
     "date": "2026-09",
     "averagePrice": 367920,
@@ -1684,8 +1684,8 @@
     "Basildon HPI",
     "CM12 completed sales"
   ],
-  "soniaRate": 3.9855,
-  "soniaAsOf": "2026-11-30",
+  "soniaRate": 3.9854,
+  "soniaAsOf": "2026-12-01",
   "localSalesDataset": {
     "byYear": {
       "2025": [
@@ -5416,7 +5416,7 @@
     }
   },
   "localSales": {
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-03",
     "periodEnd": "2026-07",
     "previousPeriodEnd": "2025-07",
     "scope": "CM12 0 postcode sector",
@@ -5440,7 +5440,7 @@
       "description": "around 5% mid-2027",
       "basis": "BoE published narrative, approximate, not a quarterly data point"
     },
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-03",
     "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
     "series": [
       {
