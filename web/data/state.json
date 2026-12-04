@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-03T14:06:04Z",
-  "lastRun": "2026-12-03T14:06:04Z",
+  "asOf": "2026-12-04T09:23:16Z",
+  "lastRun": "2026-12-04T09:23:16Z",
   "status": "UPDATED",
   "bankRate": 4.0,
   "bankRateAsOf": "2026-12-02",
@@ -692,7 +692,7 @@
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "guidance": {
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "headline": "Inflation is expected to reach about 5% by mid-2027 We’ve raised Bank Rate to reduce how much rising energy costs affect other prices",
     "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
     "note": "Extracted from official BoE explanation; checked on retrieval date"
@@ -1642,7 +1642,7 @@
   },
   "errors": [],
   "listingsAsOf": "2026-12-02T05:25:29Z",
-  "lastAttempt": "2026-12-03T14:06:04Z",
+  "lastAttempt": "2026-12-04T09:23:16Z",
   "hpi": {
     "date": "2026-09",
     "averagePrice": 367920,
@@ -5416,7 +5416,7 @@
     }
   },
   "localSales": {
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "periodEnd": "2026-07",
     "previousPeriodEnd": "2025-07",
     "scope": "CM12 0 postcode sector",
