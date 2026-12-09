@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-09T03:00:33Z",
-  "lastRun": "2026-12-09T03:00:33Z",
-  "status": "PARTIAL",
+  "asOf": "2026-12-09T19:38:15Z",
+  "lastRun": "2026-12-09T19:38:15Z",
+  "status": "UPDATED",
   "bankRate": 4.0,
-  "bankRateAsOf": "2026-12-07",
+  "bankRateAsOf": "2026-12-08",
   "history": [
     {
       "date": "1984-01-03",
@@ -595,98 +595,98 @@
     }
   ],
   "ois": {
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-08",
     "forecast": [
       {
         "months": 3,
-        "rate": 4.3987,
-        "oisForward": 4.3852
+        "rate": 4.4054,
+        "oisForward": 4.3911
       },
       {
         "months": 6,
-        "rate": 4.6531,
-        "oisForward": 4.6396
+        "rate": 4.6626,
+        "oisForward": 4.6483
       },
       {
         "months": 12,
-        "rate": 4.8355,
-        "oisForward": 4.822
+        "rate": 4.8556,
+        "oisForward": 4.8413
       }
     ],
-    "soniaBasis": 0.0135,
+    "soniaBasis": 0.0143,
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "gilts": {
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-08",
     "rpiBreakeven": null,
     "inflationReference": {
       "months": 36,
-      "rate": 3.4923
+      "rate": 3.4912
     },
     "curve": [
       {
         "months": 30,
-        "rate": 3.5713
+        "rate": 3.5695
       },
       {
         "months": 36,
-        "rate": 3.4923
+        "rate": 3.4912
       },
       {
         "months": 42,
-        "rate": 3.4265
+        "rate": 3.426
       },
       {
         "months": 48,
-        "rate": 3.3692
+        "rate": 3.369
       },
       {
         "months": 54,
-        "rate": 3.3186
+        "rate": 3.3184
       },
       {
         "months": 60,
-        "rate": 3.2743
+        "rate": 3.2738
       },
       {
         "months": 66,
-        "rate": 3.2359
+        "rate": 3.235
       },
       {
         "months": 72,
-        "rate": 3.2032
+        "rate": 3.2017
       },
       {
         "months": 78,
-        "rate": 3.1758
+        "rate": 3.1737
       },
       {
         "months": 84,
-        "rate": 3.1532
+        "rate": 3.1505
       },
       {
         "months": 90,
-        "rate": 3.135
+        "rate": 3.1318
       },
       {
         "months": 96,
-        "rate": 3.1208
+        "rate": 3.1171
       },
       {
         "months": 102,
-        "rate": 3.1101
+        "rate": 3.106
       },
       {
         "months": 108,
-        "rate": 3.1025
+        "rate": 3.0981
       },
       {
         "months": 114,
-        "rate": 3.0975
+        "rate": 3.0929
       },
       {
         "months": 120,
-        "rate": 3.0948
+        "rate": 3.09
       }
     ],
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
@@ -1586,12 +1586,9 @@
     "cpiProjection": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
     "observedCpi": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23"
   },
-  "errors": [
-    "Bank Rate: ValueError: BoE series IUDBEDR is missing or malformed",
-    "SONIA: ValueError: BoE series IUDSOIA is missing or malformed"
-  ],
+  "errors": [],
   "listingsAsOf": "2026-12-08T20:01:52Z",
-  "lastAttempt": "2026-12-09T03:00:33Z",
+  "lastAttempt": "2026-12-09T19:38:15Z",
   "hpi": {
     "date": "2026-09",
     "averagePrice": 367920,
@@ -1624,14 +1621,17 @@
     }
   },
   "runResults": [
+    "Bank Rate",
+    "SONIA",
+    "Yield curves",
     "BoE CPI projections",
     "ONS observed CPI",
     "BoE guidance",
     "Basildon HPI",
     "CM12 completed sales"
   ],
-  "soniaRate": 3.9865,
-  "soniaAsOf": "2026-12-04",
+  "soniaRate": 3.9857,
+  "soniaAsOf": "2026-12-07",
   "localSalesDataset": {
     "byYear": {
       "2025": [
