@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-08T20:01:52Z",
-  "lastRun": "2026-12-08T20:01:52Z",
-  "status": "UPDATED",
+  "asOf": "2026-12-09T03:00:33Z",
+  "lastRun": "2026-12-09T03:00:33Z",
+  "status": "PARTIAL",
   "bankRate": 4.0,
   "bankRateAsOf": "2026-12-07",
   "history": [
@@ -692,7 +692,7 @@
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "guidance": {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "headline": "Inflation is expected to reach about 5% by mid-2027 We’ve raised Bank Rate to reduce how much rising energy costs affect other prices",
     "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
     "note": "Extracted from official BoE explanation; checked on retrieval date"
@@ -1586,9 +1586,12 @@
     "cpiProjection": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
     "observedCpi": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23"
   },
-  "errors": [],
+  "errors": [
+    "Bank Rate: ValueError: BoE series IUDBEDR is missing or malformed",
+    "SONIA: ValueError: BoE series IUDSOIA is missing or malformed"
+  ],
   "listingsAsOf": "2026-12-08T20:01:52Z",
-  "lastAttempt": "2026-12-08T20:01:52Z",
+  "lastAttempt": "2026-12-09T03:00:33Z",
   "hpi": {
     "date": "2026-09",
     "averagePrice": 367920,
@@ -1621,15 +1624,11 @@
     }
   },
   "runResults": [
-    "Bank Rate",
-    "SONIA",
-    "Yield curves",
     "BoE CPI projections",
     "ONS observed CPI",
     "BoE guidance",
     "Basildon HPI",
-    "CM12 completed sales",
-    "RealtyAPI listings"
+    "CM12 completed sales"
   ],
   "soniaRate": 3.9865,
   "soniaAsOf": "2026-12-04",
@@ -5363,7 +5362,7 @@
     }
   },
   "localSales": {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "periodEnd": "2026-07",
     "previousPeriodEnd": "2025-07",
     "scope": "CM12 0 postcode sector",
