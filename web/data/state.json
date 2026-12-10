@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-09T19:38:15Z",
-  "lastRun": "2026-12-09T19:38:15Z",
+  "asOf": "2026-12-10T11:58:00Z",
+  "lastRun": "2026-12-10T11:58:00Z",
   "status": "UPDATED",
   "bankRate": 4.0,
-  "bankRateAsOf": "2026-12-08",
+  "bankRateAsOf": "2026-12-09",
   "history": [
     {
       "date": "1984-01-03",
@@ -599,21 +599,21 @@
     "forecast": [
       {
         "months": 3,
-        "rate": 4.4054,
+        "rate": 4.4055,
         "oisForward": 4.3911
       },
       {
         "months": 6,
-        "rate": 4.6626,
+        "rate": 4.6627,
         "oisForward": 4.6483
       },
       {
         "months": 12,
-        "rate": 4.8556,
+        "rate": 4.8557,
         "oisForward": 4.8413
       }
     ],
-    "soniaBasis": 0.0143,
+    "soniaBasis": 0.0144,
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "gilts": {
@@ -692,7 +692,7 @@
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "guidance": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "headline": "Inflation is expected to reach about 5% by mid-2027 We’ve raised Bank Rate to reduce how much rising energy costs affect other prices",
     "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
     "note": "Extracted from official BoE explanation; checked on retrieval date"
@@ -1588,7 +1588,7 @@
   },
   "errors": [],
   "listingsAsOf": "2026-12-08T20:01:52Z",
-  "lastAttempt": "2026-12-09T19:38:15Z",
+  "lastAttempt": "2026-12-10T11:58:00Z",
   "hpi": {
     "date": "2026-09",
     "averagePrice": 367920,
@@ -1630,8 +1630,8 @@
     "Basildon HPI",
     "CM12 completed sales"
   ],
-  "soniaRate": 3.9857,
-  "soniaAsOf": "2026-12-07",
+  "soniaRate": 3.9856,
+  "soniaAsOf": "2026-12-08",
   "localSalesDataset": {
     "byYear": {
       "2025": [
@@ -5362,7 +5362,7 @@
     }
   },
   "localSales": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "periodEnd": "2026-07",
     "previousPeriodEnd": "2025-07",
     "scope": "CM12 0 postcode sector",
