@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-11T05:14:50Z",
-  "lastRun": "2026-12-11T05:14:50Z",
+  "asOf": "2026-12-11T22:38:20Z",
+  "lastRun": "2026-12-11T22:38:20Z",
   "status": "UPDATED",
   "bankRate": 4.0,
-  "bankRateAsOf": "2026-12-09",
+  "bankRateAsOf": "2026-12-10",
   "history": [
     {
       "date": "1984-01-03",
@@ -595,98 +595,98 @@
     }
   ],
   "ois": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "forecast": [
       {
         "months": 3,
-        "rate": 4.4076,
-        "oisForward": 4.3932
+        "rate": 4.4106,
+        "oisForward": 4.3962
       },
       {
         "months": 6,
-        "rate": 4.6636,
-        "oisForward": 4.6492
+        "rate": 4.6684,
+        "oisForward": 4.654
       },
       {
         "months": 12,
-        "rate": 4.8475,
-        "oisForward": 4.8331
+        "rate": 4.8357,
+        "oisForward": 4.8213
       }
     ],
     "soniaBasis": 0.0144,
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "gilts": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "rpiBreakeven": null,
     "inflationReference": {
       "months": 36,
-      "rate": 3.4863
+      "rate": 3.4693
     },
     "curve": [
       {
         "months": 30,
-        "rate": 3.5587
+        "rate": 3.5436
       },
       {
         "months": 36,
-        "rate": 3.4863
+        "rate": 3.4693
       },
       {
         "months": 42,
-        "rate": 3.4261
+        "rate": 3.4078
       },
       {
         "months": 48,
-        "rate": 3.3732
+        "rate": 3.354
       },
       {
         "months": 54,
-        "rate": 3.3259
+        "rate": 3.3062
       },
       {
         "months": 60,
-        "rate": 3.2841
+        "rate": 3.264
       },
       {
         "months": 66,
-        "rate": 3.2476
+        "rate": 3.2272
       },
       {
         "months": 72,
-        "rate": 3.2162
+        "rate": 3.1956
       },
       {
         "months": 78,
-        "rate": 3.1897
+        "rate": 3.1689
       },
       {
         "months": 84,
-        "rate": 3.1678
+        "rate": 3.1467
       },
       {
         "months": 90,
-        "rate": 3.15
+        "rate": 3.1288
       },
       {
         "months": 96,
-        "rate": 3.136
+        "rate": 3.1146
       },
       {
         "months": 102,
-        "rate": 3.1253
+        "rate": 3.1038
       },
       {
         "months": 108,
-        "rate": 3.1176
+        "rate": 3.096
       },
       {
         "months": 114,
-        "rate": 3.1124
+        "rate": 3.0907
       },
       {
         "months": 120,
-        "rate": 3.1094
+        "rate": 3.0876
       }
     ],
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
@@ -1588,7 +1588,7 @@
   },
   "errors": [],
   "listingsAsOf": "2026-12-08T20:01:52Z",
-  "lastAttempt": "2026-12-11T05:14:50Z",
+  "lastAttempt": "2026-12-11T22:38:20Z",
   "hpi": {
     "date": "2026-09",
     "averagePrice": 367920,
@@ -1631,7 +1631,7 @@
     "CM12 completed sales"
   ],
   "soniaRate": 3.9856,
-  "soniaAsOf": "2026-12-08",
+  "soniaAsOf": "2026-12-09",
   "localSalesDataset": {
     "byYear": {
       "2025": [
@@ -5386,7 +5386,7 @@
       "description": "around 5% mid-2027",
       "basis": "BoE published narrative, approximate, not a quarterly data point"
     },
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-11",
     "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
     "series": [
       {
