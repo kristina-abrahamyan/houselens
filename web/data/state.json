@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-12T01:10:55Z",
-  "lastRun": "2026-12-12T01:10:55Z",
+  "asOf": "2026-12-12T12:54:06Z",
+  "lastRun": "2026-12-12T12:54:06Z",
   "status": "UPDATED",
   "bankRate": 4.0,
   "bankRateAsOf": "2026-12-10",
@@ -1648,7 +1648,7 @@
   },
   "errors": [],
   "listingsAsOf": "2026-12-12T01:10:55Z",
-  "lastAttempt": "2026-12-12T01:10:55Z",
+  "lastAttempt": "2026-12-12T12:54:06Z",
   "hpi": {
     "date": "2026-09",
     "averagePrice": 367920,
@@ -1688,8 +1688,7 @@
     "ONS observed CPI",
     "BoE guidance",
     "Basildon HPI",
-    "CM12 completed sales",
-    "RealtyAPI listings"
+    "CM12 completed sales"
   ],
   "soniaRate": 3.9856,
   "soniaAsOf": "2026-12-09",
