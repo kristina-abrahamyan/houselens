@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-17T12:03:21Z",
-  "lastRun": "2026-12-17T12:03:21Z",
+  "asOf": "2026-12-17T21:37:06Z",
+  "lastRun": "2026-12-17T21:37:06Z",
   "status": "UPDATED",
   "bankRate": 4.0,
   "bankRateAsOf": "2026-12-16",
@@ -1657,7 +1657,7 @@
   },
   "errors": [],
   "listingsAsOf": "2026-12-16T03:29:42Z",
-  "lastAttempt": "2026-12-17T12:03:21Z",
+  "lastAttempt": "2026-12-17T21:37:06Z",
   "hpi": {
     "date": "2026-10",
     "averagePrice": 365710,
@@ -5459,7 +5459,7 @@
       "description": "around 5% mid-2027",
       "basis": "BoE published narrative, approximate, not a quarterly data point"
     },
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-17",
     "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
     "series": [
       {
