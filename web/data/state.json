@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-17T03:50:46Z",
-  "lastRun": "2026-12-17T03:50:46Z",
+  "asOf": "2026-12-17T12:03:21Z",
+  "lastRun": "2026-12-17T12:03:21Z",
   "status": "UPDATED",
   "bankRate": 4.0,
-  "bankRateAsOf": "2026-12-15",
+  "bankRateAsOf": "2026-12-16",
   "history": [
     {
       "date": "1984-01-03",
@@ -595,105 +595,105 @@
     }
   ],
   "ois": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "forecast": [
       {
         "months": 3,
-        "rate": 4.3682,
-        "oisForward": 4.3544
+        "rate": 4.3393,
+        "oisForward": 4.3245
       },
       {
         "months": 6,
-        "rate": 4.5448,
-        "oisForward": 4.531
+        "rate": 4.4946,
+        "oisForward": 4.4798
       },
       {
         "months": 12,
-        "rate": 4.6347,
-        "oisForward": 4.6209
+        "rate": 4.5793,
+        "oisForward": 4.5645
       }
     ],
-    "soniaBasis": 0.0138,
+    "soniaBasis": 0.0148,
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "gilts": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "rpiBreakeven": null,
     "inflationReference": {
       "months": 36,
-      "rate": 3.3154
+      "rate": 3.3898
     },
     "curve": [
       {
         "months": 30,
-        "rate": 3.3769
+        "rate": 3.4623
       },
       {
         "months": 36,
-        "rate": 3.3154
+        "rate": 3.3898
       },
       {
         "months": 42,
-        "rate": 3.2654
+        "rate": 3.3329
       },
       {
         "months": 48,
-        "rate": 3.2221
+        "rate": 3.2853
       },
       {
         "months": 54,
-        "rate": 3.184
+        "rate": 3.2443
       },
       {
         "months": 60,
-        "rate": 3.1507
+        "rate": 3.2091
       },
       {
         "months": 66,
-        "rate": 3.1223
+        "rate": 3.1792
       },
       {
         "months": 72,
-        "rate": 3.0984
+        "rate": 3.1541
       },
       {
         "months": 78,
-        "rate": 3.0788
+        "rate": 3.1335
       },
       {
         "months": 84,
-        "rate": 3.0632
+        "rate": 3.1169
       },
       {
         "months": 90,
-        "rate": 3.051
+        "rate": 3.1039
       },
       {
         "months": 96,
-        "rate": 3.0421
+        "rate": 3.0941
       },
       {
         "months": 102,
-        "rate": 3.0359
+        "rate": 3.0871
       },
       {
         "months": 108,
-        "rate": 3.0322
+        "rate": 3.0826
       },
       {
         "months": 114,
-        "rate": 3.0305
+        "rate": 3.0801
       },
       {
         "months": 120,
-        "rate": 3.0306
+        "rate": 3.0794
       }
     ],
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "guidance": {
     "asOf": "2026-12-17",
-    "headline": "Inflation is expected to reach about 5% by mid-2027 We’ve raised Bank Rate to reduce how much rising energy costs affect other prices",
+    "headline": "Inflation is expected to rise to about 4% by mid-2027 We have held interest rates at 4%, having raised them in November Published on 17",
     "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
     "note": "Extracted from official BoE explanation; checked on retrieval date"
   },
@@ -1657,7 +1657,7 @@
   },
   "errors": [],
   "listingsAsOf": "2026-12-16T03:29:42Z",
-  "lastAttempt": "2026-12-17T03:50:46Z",
+  "lastAttempt": "2026-12-17T12:03:21Z",
   "hpi": {
     "date": "2026-10",
     "averagePrice": 365710,
@@ -1703,8 +1703,8 @@
     "Basildon HPI",
     "CM12 completed sales"
   ],
-  "soniaRate": 3.9862,
-  "soniaAsOf": "2026-12-14",
+  "soniaRate": 3.9852,
+  "soniaAsOf": "2026-12-15",
   "localSalesDataset": {
     "byYear": {
       "2025": [
