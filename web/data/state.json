@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19T20:41:34Z",
-  "lastRun": "2026-12-19T20:41:34Z",
+  "asOf": "2026-12-20T02:45:50Z",
+  "lastRun": "2026-12-20T02:45:50Z",
   "status": "UPDATED",
   "bankRate": 4.0,
   "bankRateAsOf": "2026-12-17",
@@ -692,7 +692,7 @@
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "guidance": {
-    "asOf": "2026-12-19",
+    "asOf": "2026-12-20",
     "headline": "Inflation is expected to rise to about 4% by mid-2027 We have held interest rates at 4%, having raised them in November Published on 17",
     "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
     "note": "Extracted from official BoE explanation; checked on retrieval date"
@@ -1734,7 +1734,7 @@
   },
   "errors": [],
   "listingsAsOf": "2026-12-18T14:41:08Z",
-  "lastAttempt": "2026-12-19T20:41:34Z",
+  "lastAttempt": "2026-12-20T02:45:50Z",
   "hpi": {
     "date": "2026-10",
     "averagePrice": 365710,
@@ -5512,7 +5512,7 @@
     }
   },
   "localSales": {
-    "asOf": "2026-12-19",
+    "asOf": "2026-12-20",
     "periodEnd": "2026-07",
     "previousPeriodEnd": "2025-07",
     "scope": "CM12 0 postcode sector",
