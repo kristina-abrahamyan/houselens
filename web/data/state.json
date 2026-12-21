@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-21T03:00:52Z",
-  "lastRun": "2026-12-21T03:00:52Z",
+  "asOf": "2026-12-21T13:46:38Z",
+  "lastRun": "2026-12-21T13:46:38Z",
   "status": "UPDATED",
   "bankRate": 4.0,
-  "bankRateAsOf": "2026-12-17",
+  "bankRateAsOf": "2026-12-18",
   "history": [
     {
       "date": "1984-01-03",
@@ -599,21 +599,21 @@
     "forecast": [
       {
         "months": 3,
-        "rate": 4.2477,
+        "rate": 4.2469,
         "oisForward": 4.2344
       },
       {
         "months": 6,
-        "rate": 4.4584,
+        "rate": 4.4576,
         "oisForward": 4.4451
       },
       {
         "months": 12,
-        "rate": 4.6487,
+        "rate": 4.6479,
         "oisForward": 4.6354
       }
     ],
-    "soniaBasis": 0.0133,
+    "soniaBasis": 0.0125,
     "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip"
   },
   "gilts": {
@@ -1734,7 +1734,7 @@
   },
   "errors": [],
   "listingsAsOf": "2026-12-18T14:41:08Z",
-  "lastAttempt": "2026-12-21T03:00:52Z",
+  "lastAttempt": "2026-12-21T13:46:38Z",
   "hpi": {
     "date": "2026-10",
     "averagePrice": 365710,
@@ -1780,8 +1780,8 @@
     "Basildon HPI",
     "CM12 completed sales"
   ],
-  "soniaRate": 3.9867,
-  "soniaAsOf": "2026-12-16",
+  "soniaRate": 3.9875,
+  "soniaAsOf": "2026-12-17",
   "localSalesDataset": {
     "byYear": {
       "2025": [
