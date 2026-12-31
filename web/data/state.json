@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-31T13:39:14Z",
-  "lastRun": "2026-12-31T13:39:14Z",
+  "asOf": "2026-12-31T22:56:26Z",
+  "lastRun": "2026-12-31T22:56:26Z",
   "status": "UPDATED",
   "bankRate": 4.0,
   "bankRateAsOf": "2026-12-30",
@@ -1789,7 +1789,7 @@
   },
   "errors": [],
   "listingsAsOf": "2026-12-29T16:13:54Z",
-  "lastAttempt": "2026-12-31T13:39:14Z",
+  "lastAttempt": "2026-12-31T22:56:26Z",
   "hpi": {
     "date": "2026-10",
     "averagePrice": 365710,
